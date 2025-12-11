@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb
+
+# Data - Arquivos extraídos dos ZIPs (são regenerados automaticamente)
+SPARC_Definitive_Test/*.dens
+SPARC_Definitive_Test/*.sfb
+SPARC_Definitive_Test/*_rotmod.dat
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Results
+results/
+output/
+figures/
+*.png
+*.pdf
+*.pkl
+*.csv
